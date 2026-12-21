@@ -14,6 +14,8 @@ find_package(rosidl_default_generators REQUIRED)
 rosidl_generate_interfaces(${PROJECT_NAME}
   "msg/SemanticTarget.msg"
   "msg/SemanticTargetArray.msg"
+  "msg/DiscoveredObject.msg"
+  "msg/DiscoveredObjectArray.msg"
   DEPENDENCIES std_msgs geometry_msgs builtin_interfaces
 )
 
