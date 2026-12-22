@@ -24,3 +24,5 @@ uint32 hit_frames                 # depth frames that saw it
 uint32 miss_frames                # depth frames that saw through its place
 builtin_interfaces/Time first_seen
 builtin_interfaces/Time last_seen
+string name                       # a short noun from a model; empty until named
+string description                # one sentence from the same model, or empty
